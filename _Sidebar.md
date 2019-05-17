@@ -27,7 +27,7 @@
             <li>create</li>
             <li>createTax</li>
             <li>delete</li>
-            <li>cdeleteTAx</li>
+            <li>deleteTax</li>
             <li>get</li>
             <li>list</li>
             <li>taxes</li>
