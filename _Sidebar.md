@@ -2,7 +2,6 @@
 <ul>
     <li>Introduction</li>
     <li>Legal</li>
-    <li>Introduction</li>
     <li>References</li>
 </ul>
 <img src="https://i.imgur.com/l21G0JR.png"/>
