@@ -1,9 +1,48 @@
-<img src="https://i.imgur.com/KeJ5d7s.png"/>
+<img src="https://i.imgur.com/qOn1wK5.png"/>
 <ul>
     <li>Introduction</li>
     <li>Legal</li>
     <li>Introduction</li>
     <li>References</li>
+</ul>
+<img src="https://i.imgur.com/l21G0JR.png"/>
+<ul>
+    <li>Balance
+        <ul>
+            <li>get</li>
+            <li>history</li>
+        </ul>
+    </li>
+    <li>Charges
+        <ul>
+            <li>capture</li>
+            <li>charge</li>
+            <li>get</li>
+            <li>list</li>
+            <li>update</li>
+        </ul>
+    </li>
+    <li>Customers
+        <ul>
+            <li>create</li>
+            <li>createTax</li>
+            <li>delete</li>
+            <li>cdeleteTAx</li>
+            <li>get</li>
+            <li>list</li>
+            <li>taxes</li>
+            <li>update</li>
+        </ul>
+    </li>
+    <li>Payouts
+        <ul>
+            <li>cancel</li>
+            <li>create</li>
+            <li>get</li>
+            <li>list</li>
+        </ul>
+    </li>
+    <li>WebHooks</li>
 </ul>
 <img src="https://i.imgur.com/CbBUoeU.png"/>
 <ul>
