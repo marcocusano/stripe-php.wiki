@@ -1,8 +1,8 @@
 <img src="https://i.imgur.com/qOn1wK5.png"/>
 <ul>
-    <li>Introduction</li>
-    <li>Legal</li>
-    <li>References</li>
+    <li><a href="/marcocusano/stripe-php/wiki#introduction">Introduction</a></li>
+    <li><a href="/marcocusano/stripe-php/wiki#legal">Legal</a></li>
+    <li><a href="/marcocusano/stripe-php/wiki#references">References</a></li>
 </ul>
 <img src="https://i.imgur.com/l21G0JR.png"/>
 <ul>
